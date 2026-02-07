@@ -1,0 +1,8 @@
+
+{
+  "name": "EnvWrist - Real-time Environmental Insights",
+  "description": "A sophisticated weather and atmosphere monitoring application providing real-time data and AI-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
